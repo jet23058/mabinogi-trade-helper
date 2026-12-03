@@ -282,6 +282,100 @@
           }
         }
       ]
+    },
+    {
+      "schemaVersion": 2,
+      "month": "2026-12",
+      "entries": [
+        {
+          "tradePostId": "karu_forest",
+          "tradeItemId": "rocking_chair",
+          "exchangeCount": 3,
+          "requirements": [
+            {
+              "itemId": "taltin_farm_blackberry_juice",
+              "quantityPerExchange": 1
+            },
+            {
+              "itemId": "taltin_farm_flower_dress",
+              "quantityPerExchange": 1
+            },
+            {
+              "itemId": "taltin_farm_strong_adhesive",
+              "quantityPerExchange": 1
+            }
+          ],
+          "tradeDetails": {
+            "nameZhTW": "搖椅",
+            "weight": 35,
+            "materialValue": 3,
+            "slotCount": 1
+          }
+        },
+        {
+          "tradePostId": "oasis",
+          "tradeItemId": "red_hourglass",
+          "exchangeCount": 2,
+          "requirements": [
+            {
+              "itemId": "taltin_farm_reinforced_fiber",
+              "quantityPerExchange": 1
+            },
+            {
+              "itemId": "taltin_farm_twilight_lute",
+              "quantityPerExchange": 1
+            }
+          ],
+          "tradeDetails": {
+            "nameZhTW": "紅沙漏",
+            "weight": 35,
+            "materialValue": 2,
+            "slotCount": 1
+          }
+        },
+        {
+          "tradePostId": "calida",
+          "tradeItemId": "hot_spring_diffuser",
+          "exchangeCount": 2,
+          "requirements": [
+            {
+              "itemId": "moonlight_rapids_grain_bread_box",
+              "quantityPerExchange": 1
+            },
+            {
+              "itemId": "hematite_plate",
+              "quantityPerExchange": 1
+            }
+          ],
+          "tradeDetails": {
+            "nameZhTW": "琥珀寶石碎片",
+            "weight": 35,
+            "materialValue": 2,
+            "slotCount": 1
+          }
+        },
+        {
+          "tradePostId": "pera",
+          "tradeItemId": "dragon_fan",
+          "exchangeCount": 2,
+          "requirements": [
+            {
+              "itemId": "moonlight_rapids_grain_bread_box",
+              "quantityPerExchange": 1
+            },
+            {
+              "itemId": "wild_berry_cream_sauce_box",
+              "quantityPerExchange": 1
+            }
+          ],
+          "tradeDetails": {
+            "nameZhTW": "赤魚雕像",
+            "weight": 35,
+            "materialValue": 2,
+            "slotCount": 1
+          }
+        }
+      ]
     }
   ]
 }
